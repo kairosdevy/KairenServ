@@ -17,7 +17,7 @@
 
 ## Présentation
 
-**KaïrenServ**, anciennement JadoServ, est une application de gestion locale conçue pour créer, importer et administrer des serveurs Minecraft Bedrock sur Windows.
+**KaïrenServ** est une application de gestion locale conçue pour créer, importer et administrer des serveurs Minecraft Bedrock sur Windows.
 
 Son interface **Catppuccin Mocha Mauve** réunit les outils nécessaires au lancement des serveurs, à la gestion des fichiers et des plugins, à la configuration réseau et à la sauvegarde des données. Plusieurs logiciels serveur sont disponibles dans une seule application.
 
@@ -63,7 +63,7 @@ Son interface **Catppuccin Mocha Mauve** réunit les outils nécessaires au lanc
 4. Lance KaïrenServ, puis clique sur **Nouveau serveur** ou **Importer un serveur**.
 5. Sélectionne le logiciel serveur et configure son environnement, ses ports et ses options.
 
-**Tu utilises déjà JadoServ ?** Ferme l'ancienne application avant de lancer KaïrenServ. Les répertoires de données existants sont réutilisés lorsqu'ils sont détectés.
+**Tu possèdes déjà des serveurs ?** Utilise l’option **Importer un serveur** pour gérer tes installations existantes.
 
 ## 🌐 Configuration réseau
 
@@ -102,7 +102,7 @@ Les nouvelles installations stockent leurs données locales dans :
 └── serveurs.json
 ```
 
-Si des données JadoServ existantes sont détectées, leur emplacement historique peut être conservé. Chaque serveur peut utiliser un dossier personnalisé.
+Chaque serveur peut utiliser un dossier personnalisé. Les données existantes sont conservées lors des mises à jour de l’application.
 
 ## 🐞 Assistance et développement
 
