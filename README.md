@@ -7,7 +7,6 @@
 [![Version](https://img.shields.io/github/v/release/kairosdevy/KairenServ?color=cba6f7&label=Version&style=for-the-badge)](https://github.com/kairosdevy/KairenServ/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-89b4fa?style=for-the-badge&logo=windows)
 ![Minecraft](https://img.shields.io/badge/Minecraft-Bedrock-a6e3a1?style=for-the-badge)
-![Thème](https://img.shields.io/badge/Catppuccin-Mocha%20Mauve-cba6f7?style=for-the-badge)
 
 [**📥 Télécharger KaïrenServ**](https://github.com/kairosdevy/KairenServ/releases/latest) • [**🐞 Signaler un problème**](https://github.com/kairosdevy/KairenServ/issues/new) • [**📋 Historique des versions**](https://github.com/kairosdevy/KairenServ/releases)
 
